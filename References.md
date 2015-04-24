@@ -4,9 +4,9 @@
 - SpinKit
 
 ####Example Files
-- Example file 1
-- Example file 2
-- Example file 3
+- Example file 1: http://ashleylab.stanford.edu/tools/tools-scripts.html
+- Example file 2: http://compbio.uthsc.edu/microarray/lecture1.htm
+- Example file 3: http://genome-www.stanford.edu/clustering/
 
 ##Other Resources
 ####Microarray Analysis Information
