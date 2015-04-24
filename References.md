@@ -1,3 +1,19 @@
+##In Program
+####Code Used Directly From External Sources
+- Bootstrap
+- SpinKit
+
+####Example Files
+- Example file 1
+- Example file 2
+- Example file 3
+
+##Other Resources
+####Microarray Analysis Information
+- Clustering paper
+- Microarray paper
+
+####All Presentation References
 - http://compbio.uthsc.edu/microarray/lecture1.htm
 - http://eh3.uc.edu/ftreeview/
 - http://www.metaboanalyst.ca/MetaboAnalyst/faces/home.xhtml
