@@ -128,3 +128,4 @@
 - http://www.r-bloggers.com/setting-graph-margins-in-r-using-the-par-function-and-lots-of-cow-milk/
 - http://www.programmingr.com/content/controlling-margins-and-axes-oma-and-mgp/
 - https://stat.ethz.ch/R-manual/R-devel/library/graphics/html/par.html
+- http://permalink.gmane.org/gmane.science.biology.informatics.conductor/21701
