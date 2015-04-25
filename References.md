@@ -3,6 +3,10 @@
 - Bootstrap
 - SpinKit
 
+####Libraries Used
+- Shiny
+- Gplots
+
 ####Example Files
 - Example file 1: http://ashleylab.stanford.edu/tools/tools-scripts.html
 - Example file 2: http://compbio.uthsc.edu/microarray/lecture1.htm
