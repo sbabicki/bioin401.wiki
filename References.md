@@ -133,3 +133,4 @@
 - http://www.programmingr.com/content/controlling-margins-and-axes-oma-and-mgp/
 - https://stat.ethz.ch/R-manual/R-devel/library/graphics/html/par.html
 - http://permalink.gmane.org/gmane.science.biology.informatics.conductor/21701
+- http://stackoverflow.com/questions/16559250/error-in-heatmap-2-gplots/25877485#25877485
