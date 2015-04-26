@@ -1,11 +1,11 @@
 ##In Program
 ####Code Used Directly From External Sources
-- Bootstrap
-- SpinKit
+- [Bootswatch](https://bootswatch.com/sandstone/)
+- [SpinKit](http://tobiasahlin.com/spinkit/)
 
 ####Libraries Used
-- Shiny
-- Gplots
+- [Shiny](http://shiny.rstudio.com/)
+- [Gplots](http://cran.r-project.org/web/packages/gplots/index.html)
 
 ####Example Files
 - Example file 1: http://ashleylab.stanford.edu/tools/tools-scripts.html
@@ -13,10 +13,6 @@
 - Example file 3: http://genome-www.stanford.edu/clustering/
 
 ##Other Resources
-####Microarray Analysis Information
-- Clustering paper
-- Microarray paper
-
 ####All Presentation References
 - http://compbio.uthsc.edu/microarray/lecture1.htm
 - http://eh3.uc.edu/ftreeview/
