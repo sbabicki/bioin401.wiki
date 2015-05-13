@@ -44,6 +44,11 @@ $ sudo restart shiny-server
 $ sudo stop shiny-server
 </code></pre>
 
+# 8) Edit permissions in the app folder if png or pdf devices are used
+<pre><code>
+$ sudo chmod 757 -R /srv/shiny-server/bioin401/
+</code></pre>
+
 # Other useful commands: 
 #### Access server
 <pre><code>
