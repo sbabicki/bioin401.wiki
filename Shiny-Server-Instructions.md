@@ -79,7 +79,7 @@ $ status shiny-server
 /etc/init/shiny-server.conf
 
 #### Customizable config file, contains info on directory and port used
-/etc/shiny-server/shiny-server.config
+/etc/shiny-server/shiny-server.conf
 
 #### Default directory used, specified in config file 
 /srv/shiny-server/
