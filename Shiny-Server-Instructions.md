@@ -85,4 +85,5 @@ $ status shiny-server
 /srv/shiny-server/
 
 #### IP
-http://107.170.146.233
+http://107.170.146.233/bioin401
+
