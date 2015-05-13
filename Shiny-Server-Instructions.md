@@ -37,17 +37,16 @@ $ cd /srv/shiny-server/
 $ git clone https://github.com/sbabicki/bioin401
 </code></pre>
 
-# 7) Shiny-server commands for starting/stopping the server
-<pre><code>
-$ sudo start shiny-server
-$ sudo restart shiny-server
-$ sudo stop shiny-server
-</code></pre>
-
-# 8) Edit permissions in the app folder if png or pdf devices are used
+# 7) Edit permissions in the app folder if png or pdf devices are used
 <pre><code>
 $ sudo chmod 757 -R /srv/shiny-server/bioin401/
 </code></pre>
+
+# 8) Start the shiny server
+<pre><code>
+$ sudo start shiny-server
+</code></pre>
+
 
 # Other useful commands: 
 #### Access server
@@ -58,6 +57,13 @@ $ ssh do-shiny-1
 #### Check the IP Adress for the server
 <pre><code>
 $ curl -s checkip.dyndns.org | sed -e 's/.*Current IP Address: //' -e 's/<.*$//'  
+</code></pre>
+
+#### Starting, restarting, and stopping the shiny server
+<pre><code>
+$ sudo start shiny-server
+$ sudo restart shiny-server
+$ sudo stop shiny-server
 </code></pre>
 
 #### Check the status of the server
