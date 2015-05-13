@@ -2,6 +2,8 @@
 - http://www.rstudio.com/products/shiny/download-server/
 - http://rstudio.github.io/shiny-server/latest/
 
+---- 
+
 # 1) Install R
 <pre><code>
 $ sudo yum update
@@ -47,6 +49,7 @@ $ sudo chmod 757 -R /srv/shiny-server/bioin401/
 $ sudo start shiny-server
 </code></pre>
 
+----
 
 # Other useful commands: 
 #### Access server
