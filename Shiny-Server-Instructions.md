@@ -84,6 +84,9 @@ $ status shiny-server
 #### Default directory used, specified in config file 
 /srv/shiny-server/
 
+#### Default directory for log files
+/var/log/shiny-server/
+
 #### IP
 http://107.170.146.233/bioin401
 
