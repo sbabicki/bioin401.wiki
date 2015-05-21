@@ -1,6 +1,7 @@
 # Resources
 - http://www.rstudio.com/products/shiny/download-server/
 - http://rstudio.github.io/shiny-server/latest/
+- https://www.digitalocean.com/community/tutorials/how-to-add-swap-on-centos-6
 
 ---- 
 
