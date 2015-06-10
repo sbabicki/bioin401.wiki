@@ -6,6 +6,7 @@
 ####Libraries Used
 - [Shiny](http://shiny.rstudio.com/)
 - [Gplots](http://cran.r-project.org/web/packages/gplots/index.html)
+- [Ctc](http://www.bioconductor.org/packages/release/bioc/manuals/ctc/man/ctc.pdf)
 
 ####Example Files
 - Example file 1: http://ashleylab.stanford.edu/tools/tools-scripts.html
